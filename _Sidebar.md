@@ -2,9 +2,10 @@
 
 - Modal
 - Button
+- [color palettes](https://github.com/es6frontendstudy2021/cheese-ui-component/wiki/ColorPalettes)
 
 <br/>
         
 ## MaterialDesignSystem
       
-- ### [Button](./MaterialButton.md)
+- [Button](https://github.com/es6frontendstudy2021/cheese-ui-component/wiki/MaterialButton)
