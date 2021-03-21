@@ -216,6 +216,14 @@ contained button은 작업을 명확히 하고 버튼에 주의를 환기 시키
 
 
 
+<br/>
+
+## [Specs](https://material.io/components/buttons#specs)
+
+![](./img/buttonSpec.png)
+
+
+
 
 
 
