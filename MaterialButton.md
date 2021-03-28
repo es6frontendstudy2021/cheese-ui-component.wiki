@@ -226,6 +226,68 @@ contained button은 작업을 명확히 하고 버튼에 주의를 환기 시키
 
 
 
+## [Theming](https://material.io/components/buttons#theming)
+
+### Crane Material theme ([link](https://material.io/design/material-studies/crane.html))
+
+![](./img/craneButton.png)
+
+#### Color
+
+Crane's button 들은 컨테이너, 텍스트 엘리먼트에 커스텀 칼라를 사용한다. 
+
+![](./img/craneButtonColor.png)
+
+
+
+| Element   | Category   | Attribute          | Value             |
+| --------- | ---------- | ------------------ | ----------------- |
+| Container | Primary    | Color<br />Opacity | #5C1349<br />100% |
+| Text      | On Primary | Color<br />Opacity | #FFFFFF<br />100% |
+
+
+
+<br/>
+
+
+
+#### Typography
+
+Crane's button 들은 버튼 텍스트에 커스텀 타이포그래피를 사용한다. 
+
+![](./img/craneButtonText.png)
+
+
+
+| Element | Category | Attribute                              | Value                                       |
+| ------- | -------- | -------------------------------------- | ------------------------------------------- |
+| Text    | Button   | Typeface<br />Font<br />Size<br />Case | Raleway<br />SemiBold<br />14<br />All caps |
+
+
+
+<br/>
+
+
+
+#### Shape
+
+Crane's button 컨테이너들은 커스텀 코너 모양을 가진다. (50% radius)
+Crane buttons 들은 small component shape category에 있으며 커스텀 사이즈를 사용한다.
+
+![](./img/craneButtonShape.png)
+
+
+
+| Element   | Category  | Attribute        | Value            |
+| --------- | --------- | ---------------- | ---------------- |
+| Container | Override* | Family<br />Size | Rounded<br />50% |
+
+
+
+
+
+
+
 
 
 
